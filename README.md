@@ -35,7 +35,7 @@
 ### 步骤1：克隆本仓库
 
 ```bash
-git clone https://github.com/WindOfTheSouth/karpathy-style-claude-code.git
+git clone https://github.com/AGR67T029/karpathy-style-claude-code.git
 cd karpathy-style-claude-code
 ```
 
