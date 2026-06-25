@@ -35,8 +35,8 @@
 ### 步骤1：克隆本仓库
 
 ```bash
-git clone https://github.com/WindOfTheSouth/ai-collaboration-framework.git
-cd ai-collaboration-framework
+git clone https://github.com/WindOfTheSouth/karpathy-style-claude-code.git
+cd karpathy-style-claude-code
 ```
 
 ### 步骤2：复制配置文件到你的项目
